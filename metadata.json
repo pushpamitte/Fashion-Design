@@ -1,0 +1,5 @@
+{
+  "name": "StitchAI: project",
+  "description": "A high-end fashion design platform that generates unique clothing designs from text prompts and finds similar affordable options online using Google Search grounding.",
+  "requestFramePermissions": []
+}
